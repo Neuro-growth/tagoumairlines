@@ -1,0 +1,14 @@
+export type Aircraft = {
+  slug: string; name: string; category: string; year: string; location: string;
+  condition: 'New' | 'Pre-owned'; summary: string; image: string; specs: { label: string; value: string }[];
+  featured?: boolean;
+};
+
+// Demonstration entries only. Replace with verified Tagoum Aviation inventory before publishing.
+export const aircraft: Aircraft[] = [
+  { slug: 'business-jet-example', name: 'Business Jet', category: 'Jets', condition: 'Pre-owned', year: 'By enquiry', location: 'South Africa / on request', summary: 'An illustrative business jet listing. Request current availability and verified specifications.', image: 'https://images.unsplash.com/photo-1540962351504-03099e0a754b?auto=format&fit=crop&w=1800&q=85', featured: true, specs: [{label:'Category',value:'Business jet'},{label:'Condition',value:'Pre-owned example'},{label:'Year',value:'Confirm availability'},{label:'Availability',value:'Enquire with Tagoum Aviation'}] },
+  { slug: 'executive-helicopter-example', name: 'Executive Helicopter', category: 'Helicopters', condition: 'New', year: 'By enquiry', location: 'South Africa / on request', summary: 'An illustrative new helicopter listing. Contact us to discuss suitable aircraft and availability.', image: 'https://images.unsplash.com/photo-1474302770737-173ee21bab63?auto=format&fit=crop&w=1800&q=85', featured: true, specs: [{label:'Category',value:'Helicopter'},{label:'Condition',value:'New example'},{label:'Year',value:'Confirm availability'},{label:'Availability',value:'Enquire with Tagoum Aviation'}] },
+  { slug: 'single-engine-aircraft-example', name: 'Single-engine Aircraft', category: 'Piston aircraft', condition: 'Pre-owned', year: 'By enquiry', location: 'South Africa / on request', summary: 'An illustrative pre-owned aircraft listing. Request verified details from our team.', image: 'https://images.unsplash.com/photo-1506947411487-a56738267384?auto=format&fit=crop&w=1800&q=85', featured: true, specs: [{label:'Category',value:'Single-engine piston'},{label:'Condition',value:'Pre-owned example'},{label:'Year',value:'Confirm availability'},{label:'Availability',value:'Enquire with Tagoum Aviation'}] },
+  { slug: 'twin-turboprop-example', name: 'Twin Turboprop', category: 'Turboprops', condition: 'Pre-owned', year: 'By enquiry', location: 'South Africa / on request', summary: 'An illustrative twin turboprop listing. Contact Tagoum Aviation for current opportunities.', image: 'https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=1800&q=85', specs: [{label:'Category',value:'Twin turboprop'},{label:'Condition',value:'Pre-owned example'},{label:'Year',value:'Confirm availability'},{label:'Availability',value:'Enquire with Tagoum Aviation'}] },
+];
+export const categories = ['All Aircraft','New','Pre-owned','Helicopters','Jets','Turboprops','Piston aircraft'];
